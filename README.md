@@ -22,6 +22,7 @@ Melanoma is one of the most dangerous forms of skin cancer that spreads quickly 
 - Binary classification: Melanoma vs Benign
 - Strong class imbalance with benign lesions appearing far more frequently
 - Images from various dermoscopic devices and clinical settings
+- Training_Input Data can't be uploaded to Github as of file constraints (work was done in Azure AI Studio Instance)
 
 ### Dataset Statistics
 | Class | Count | Percentage |
